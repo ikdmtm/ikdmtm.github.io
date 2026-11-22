@@ -54,6 +54,7 @@
   .c-moji { background:#c8401a; color:#fff; }
   .c-taki { background:#090605; color:#f2a44e; }
   .c-hs   { background:#0b0c0f; color:#d9ff4a; }
+  .c-snap { background:#ffb300; color:#231a00; }
   .c-word { background:#f6c95f; color:#2a1d05; }
   .c-pia  { background:#070b12; color:#f3cf7e; }
 
@@ -112,6 +113,12 @@
   .hs h2 { font:800 clamp(40px,5.4vw,72px)/1.1 ui-monospace,"SF Mono",Menlo,Consolas,monospace; letter-spacing:.02em; color:var(--fg); }
   .hs h2 span { color:var(--accent); }
   .hs h2 small { display:block; margin-top:12px; font:500 clamp(14px,1.3vw,18px)/1.4 "Zen Kaku Gothic New",sans-serif; letter-spacing:.3em; color:var(--fg); opacity:.7; }
+  /* Snapworks */
+  .snap { --bg:#eef1f4; --fg:#1c2631; --accent:#ffb300; background:linear-gradient(180deg,#e3e8ee 0%,#f3f5f8 100%); }
+  .snap h2 { font:900 clamp(40px,5.4vw,72px)/1.1 "Zen Kaku Gothic New",sans-serif; letter-spacing:.01em; color:var(--fg); }
+  .snap h2 small { display:block; margin-top:12px; font-size:clamp(14px,1.3vw,18px); font-weight:500; letter-spacing:.3em; opacity:.7; }
+  .snap .go { color:#231a00; box-shadow:0 4px 0 #c98a00; }
+  .snap .shot { border-radius:14px; box-shadow:0 0 0 1px rgba(28,38,49,.08),0 24px 60px rgba(28,38,49,.18); }
   .hs .screens img { box-shadow:0 0 0 1px rgba(255,255,255,.12),0 24px 60px rgba(0,0,0,.55); }
 
   /* WORDECK */
@@ -166,6 +173,7 @@
     <li class="c-taki"><a href="#takibi"><b>takibi</b><span>使えます</span></a></li>
     <li class="c-moji"><a href="#mojie"><b>MOJIE</b><span>使えます</span></a></li>
     <li class="c-hs"><a href="#humanspec"><b>HUMAN SPEC</b><span>遊べます</span></a></li>
+    <li class="c-snap"><a href="#snapworks"><b>Snapworks</b><span>遊べます</span></a></li>
     <li class="c-word"><a href="#wordeck"><b>WORDECK</b><span>制作中</span></a></li>
     <li class="c-pia"><a href="#piano"><b>Piano Rhythm</b><span>制作中</span></a></li>
   </ol>
@@ -268,6 +276,20 @@
         <img src="assets/humanspec-reasoning.webp" alt="3×3に並んだ図形から、右下に入る1枚を選ぶパターン推論の画面" loading="lazy">
         <img src="assets/humanspec-spatial.webp" alt="2つの図形が、回しただけか裏返したかを答えるメンタルローテーションの画面" loading="lazy">
       </div>
+    </div>
+  </section>
+
+  <section class="work snap" id="snapworks">
+    <div class="inner split">
+      <div class="copy">
+        <p class="kind">ブラウザで遊べる3Dブロック組み立て</p>
+        <h2>Snapworks<small>スナップワークス</small></h2>
+        <p>部品が足りない、なくす、置く場所がない、を気にせずに好きなものを作れる3Dのブロック組み立てアプリです。202種類の部品と18色が使い放題で、ポッチにぴったりはまる置き方、部品の検索、品番つきの部品表、作品ごとに8〜96ポッチで変えられるベースに対応しています。部品の形はすべてコードで作っています。</p>
+        <p>Googleログインでクラウド保存と作品の公開・共有ができますが、保存するのは本人を区別するIDだけで、メールアドレスや名前は保存しません。公開された作品は3Dで回して見られて、部品をタップすると名前と色がわかります。</p>
+        <p class="tech">JavaScript / three.js / Cloudflare Workers / D1</p>
+        <a class="go" href="https://snapworks.ikdmtm.workers.dev/" target="_blank" rel="noopener">作ってみる →</a>
+      </div>
+      <div class="shot"><img src="assets/snapworks.webp" alt="Snapworksの制作画面。左に部品トレイ、中央に赤い屋根の家やヤシの木、街灯が並ぶ町かどの作品" loading="lazy"></div>
     </div>
   </section>
 
